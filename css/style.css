@@ -1,0 +1,227 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+#header {
+  margin-top: 40px;
+  /* margin-bottom: 30px; */
+  color: rgba(0, 0, 0, 0.074);
+}
+
+.header {
+  display: flex;
+  /* justify-content: space-between; */
+  align-items: center;
+  gap: 100px;
+}
+
+.header-logo {
+  display: flex;
+}
+
+.header-logo h6 {
+  color: #263238cc;
+}
+
+.header-nav {
+  display: flex;
+  gap: 50px;
+}
+
+.header-nav a {
+  text-decoration: none;
+  color: #1f2e35cc;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.header-img {
+  display: flex;
+}
+
+.header-img img {
+  width: 25px;
+  /* padding: 0 10px 0 10px; */
+  margin: 0 10px 0 10px;
+}
+
+/* .main-text h1 span {
+  color: #ee4248;
+} */
+
+.main {
+  margin-top: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.main h1 {
+  font-weight: 500;
+  font-size: 32px;
+}
+
+.main-text p {
+  margin: 30px 0;
+  font-size: 20px;
+  font-weight: 400;
+  color: #30444e;
+  width: 620px;
+}
+
+.main-text button {
+  width: 161px;
+  height: 53px;
+  border-radius: 5px;
+  background-color: #ee4248;
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 400;
+  border: none;
+}
+
+.blok {
+  display: flex;
+  /* justify-content: space-between; */
+  gap: 100px;
+  align-items: center;
+  background-color: #f6f6f6;
+  width: 1440;
+  height: 500;
+  top: 750px;
+  opacity: 1;
+  /* margin: 0 0 50px 0; */
+  padding: 20px 0 50px 0;
+  margin: 100px 0 0 0;
+}
+
+.adi h1 span {
+  color: #ee4248;
+  font-size: 32px;
+  font-weight: 500;
+}
+
+.adi p span {
+  color: #ee4248;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.adi p {
+  font-size: 20px;
+  font-weight: 400;
+  color: #30444e;
+  /* padding: 20px 0 20 0; */
+}
+
+.container h1 {
+  padding: 100px 0 70px 400px;
+  width: 288;
+  height: 43;
+  top: 20px;
+  left: 419px;
+  font-size: 32px;
+  font-weight: 500;
+  color: #1f2e35;
+}
+
+.diko img {
+  width: 100px;
+  height: 100px;
+  /* top: 24px;
+  left: 24px; */
+  /* margin: 300px 0 30px 0; */
+}
+
+.diko h3 {
+  /* width: 151px;
+  height: 37px;
+  top: 139px;
+  left: 24px; */
+  font-size: 30px;
+  font-weight: 500;
+  color: #ee4248;
+}
+
+.diko p {
+  width: 319px;
+  height: 108px;
+  padding: 20px 0 20px 0;
+}
+
+.diko button {
+  width: 120px;
+  height: 45px;
+  background-color: #ee4248;
+  color: #ffffff;
+  border-radius: 5px;
+  border: none;
+}
+
+/* .container {
+  display: flex;
+} */
+
+/* .section {
+  display: flex;
+} */
+
+.content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* padding: 20px 0 20px 0; */
+}
+
+.terminal {
+  padding: 150px 0 10px 0;
+  display: flex;
+}
+
+.ball h3 {
+  font-weight: 500;
+  font-size: 20px;
+  padding: 5px 0 10px 0;
+  color: #263238;
+}
+
+.ball h6 {
+  font-weight: 100;
+  font-size: 15px;
+  color: #263238ab;
+  padding: 0 0 10px 0;
+}
+
+.gorun {
+  display: flex;
+  /* justify-content: space-between; */
+  gap: 50px;
+}
+
+.file h2 {
+  font-size: 25px;
+  font-weight: 500;
+  color: #263238;
+}
+
+.file p {
+  font-weight: 200;
+  font-size: 18px;
+  color: #263238c5;
+}
+
+.adikosh img {
+  width: 100%;
+  max-width: 1270px;
+  height: 50px;
+  margin: 50px 0;
+}
